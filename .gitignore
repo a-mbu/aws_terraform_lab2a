@@ -1,0 +1,221 @@
+# ==================================================
+# TERRAFORM SPECIFIC
+# ==================================================
+
+# Local .terraform directories
+**/.terraform/*
+.terraform/
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Ignore any .tfvars files that may contain sensitive data, such as
+# password, private keys, and other secrets. These should not be part of
+# version control as they are data points which are potentially sensitive
+# and subject to change depending on the environment.
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are usually used to override resources locally and so
+# are not checked in
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files you do wish to add to version control using negated pattern
+# !example_override.tf
+
+# Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan
+# example: *tfplan*
+*.tfplan
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# ==================================================
+# ENVIRONMENT & SECRETS
+# ==================================================
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Secret files
+secrets.tfvars
+secrets.*.tfvars
+*.secret
+*.secret.*
+secret.auto.tfvars
+secret.tfvars.json
+
+# Sensitive HCL files
+*.hcl
+*.hcl.json
+
+# Terragrunt if you use it
+.terragrunt-cache/
+terragrunt.hcl
+
+# ==================================================
+# IDE & EDITOR FILES
+# ==================================================
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*#*
+.#*
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==================================================
+# OS & TEMPORARY FILES
+# ==================================================
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.pid
+*.pid.lock
+*.pid.lock.json
+
+# Backup files
+*.bak
+*.backup
+*.save
+
+# ==================================================
+# TERRAFORM LOCK FILES (OPTIONAL - Read Note Below)
+# ==================================================
+
+# Uncomment if you DON'T want to commit .terraform.lock.hcl
+# .terraform.lock.hcl
+
+# ==================================================
+# PROVIDER SPECIFIC
+# ==================================================
+
+# AWS CLI
+.aws/
+*.pem
+*.p12
+*.cer
+*.crt
+*.key
+*.pub
+
+# Azure CLI
+.azure/
+
+# GCP CLI
+.gcp/
+*.json
+*.p12
+*.key
+
+# ==================================================
+# TERRAFORM CACHE & PLUGINS
+# ==================================================
+
+# Plugin cache
+.terraform.d/
+.terraform.d/plugin-cache/
+
+# Terratest (if used)
+test/
+
+# ==================================================
+# LOGS & OUTPUTS
+# ==================================================
+
+# Terraform outputs
+terraform.out
+terraform-output.log
+
+# Logs
+*.log
+logs/
+terraform.log
+
+# Plan outputs
+plan.out
+*.plan.out
+
+# ==================================================
+# BUILD & DEPLOYMENT ARTIFACTS
+# ==================================================
+
+# Build artifacts
+build/
+dist/
+out/
+target/
+bin/
+
+# Deployment artifacts
+.deploy/
+.pipeline/
+
+# ==================================================
+# DOCUMENTATION GENERATED FILES
+# ==================================================
+
+# Generated documentation
+docs/terraform.md
+terraform-docs/
+
+# ==================================================
+# MODULES (if using git submodules)
+# ==================================================
+
+# Git submodules (if you don't want to track them)
+modules/**/.git
+modules/**/.terraform

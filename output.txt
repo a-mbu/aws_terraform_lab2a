@@ -1,0 +1,6 @@
+chewbacca_private_ec2_instance_id_bonus = "i-045f33540f6230ffa"
+chewbacca_vpce_logs_id = "vpce-0860903fe617cfbf4"
+chewbacca_vpce_s3_id = "vpce-046d99d1ab4fc833a"
+chewbacca_vpce_secrets_id = "vpce-0a4f02e03d1ad5293"
+chewbacca_vpce_ssm_id = "vpce-03fb395d7a38b6825"
+chewbacca-vpc01 = "vpc-01b607934d00f114c"
